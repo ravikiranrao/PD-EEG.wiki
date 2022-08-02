@@ -22,7 +22,7 @@ and sustainable tool for PD diagnosis vis-a ́-vis self reports, expert assessme
 
 --------------------------------
 ## Overview
-![Overview](github.com/ravikiranrao/PD-EEG/images/EEG_overview.png)
+![Overview](https://github.com/ravikiranrao/PD-EEG/blob/main/images/EEG_overview.png)
 
 Our pipeline involves (a) EEG pre-processing and extraction of features such as Spectral Power Vectors (SPV)
 and Common Spatial Patterns (CSP), (b) feeding of these features or derived representations such as EEG images
